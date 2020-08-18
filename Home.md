@@ -5,3 +5,6 @@ Welcome to the assessment wiki!
 
 ### 制約事項
 Chrome でしか動作しません。
+
+### いいところの見つけ方
+MYKM様がネットを利用して占ってくださいます。
